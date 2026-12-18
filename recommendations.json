@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "week": "2026-12-14",
+      "title": "Hamilton",
+      "subtitle": "Original Broadway Cast Recording (2015)",
+      "description": "Write your personal pitch here: why you love it, which song to start with, who it reminds you of.",
+      "spotifyUrl": "https://open.spotify.com/search/Hamilton%20Original%20Broadway%20Cast"
+    },
+    {
+      "week": "2026-12-21",
+      "title": "Les Misérables",
+      "subtitle": "Original London Cast Recording (1985)",
+      "description": "Placeholder text. Replace the Spotify link with the real album link (Share > Copy link to album).",
+      "spotifyUrl": "https://open.spotify.com/search/Les%20Miserables%20Original%20London%20Cast"
+    },
+    {
+      "week": "2026-12-28",
+      "title": "Wicked",
+      "subtitle": "Original Broadway Cast Recording (2003)",
+      "description": "Placeholder text. Add one new entry per week; any date works, it snaps to that week's Monday.",
+      "spotifyUrl": "https://open.spotify.com/search/Wicked%20Original%20Broadway%20Cast"
+    }
+  ]
+}
