@@ -1,25 +1,60 @@
+
+Recommendations
+ · JSON
 {
   "recommendations": [
     {
       "week": "2026-12-14",
       "title": "Hamilton",
-      "subtitle": "Original Broadway Cast Recording (2015)",
-      "description": "Write your personal pitch here: why you love it, which song to start with, who it reminds you of.",
-      "spotifyUrl": "https://open.spotify.com/search/Hamilton%20Original%20Broadway%20Cast"
+      "subtitle": "A musical to start with",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Write your personal pitch here: why you love it, which song to start with."
+        },
+        {
+          "type": "image",
+          "url": "https://picsum.photos/800/450",
+          "caption": "Optional caption under the image"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "title": "Replace with the video you want to share"
+        },
+        {
+          "type": "link",
+          "url": "https://open.spotify.com/search/Hamilton",
+          "label": "Listen on Spotify"
+        }
+      ]
     },
     {
       "week": "2026-12-21",
-      "title": "Les Misérables",
-      "subtitle": "Original London Cast Recording (1985)",
-      "description": "Placeholder text. Replace the Spotify link with the real album link (Share > Copy link to album).",
-      "spotifyUrl": "https://open.spotify.com/search/Les%20Miserables%20Original%20London%20Cast"
+      "title": "A text-only week",
+      "subtitle": "Blocks are all optional",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use as many or as few blocks as you want, in any order."
+        }
+      ]
     },
     {
       "week": "2026-12-28",
-      "title": "Wicked",
-      "subtitle": "Original Broadway Cast Recording (2003)",
-      "description": "Placeholder text. Add one new entry per week; any date works, it snaps to that week's Monday.",
-      "spotifyUrl": "https://open.spotify.com/search/Wicked%20Original%20Broadway%20Cast"
+      "title": "A link-only week",
+      "blocks": [
+        {
+          "type": "link",
+          "url": "https://example.com",
+          "label": "Read the article"
+        },
+        {
+          "type": "link",
+          "url": "https://example.com",
+          "label": "A second link"
+        }
+      ]
     }
   ]
 }
